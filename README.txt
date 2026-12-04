@@ -1,0 +1,1 @@
+Sample output images for Save the Penny. Includes menu, expense entry, listing, summary, mood, badges, validation, save/exit, pie chart and sample CSV.
